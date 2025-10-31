@@ -1,0 +1,42 @@
+.kotak{
+    width: 450px;
+    height: 350px;
+}
+
+.kotak1{
+    width: 170px;
+    background-color: brown;
+    height: 140px; 
+    margin-left: 1px;
+    border: 1px solid grey;
+}
+
+.kotak2{
+    width: 170px;
+    background-color:green;
+    height: 140px;
+    display: inline-block;
+    border: white solid;
+    margin-left: 1px; 
+    border: 1px grey solid;
+}
+
+.kotak3{
+    width: 170px;
+    background-color: blue;
+    height: 140px;
+    margin-left: 172px;
+    margin-top: -287px;
+    border: 1px grey solid;
+}
+
+.kotak4{
+    width: 170px;
+    background-color: yellow;
+    height: 140px; 
+    display: inline-block;
+    margin-left: 172px;
+    margin-top:0px;
+    border: 1px grey solid;
+   
+}

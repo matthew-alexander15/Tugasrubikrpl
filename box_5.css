@@ -1,0 +1,25 @@
+.bendera{
+    width:500px;
+    height:320px;
+    border: black 1px ;
+}
+
+.atas{
+    background-color: red;
+    height:40%;
+    width:100%;
+}
+
+.tengah{
+    background-color: white;
+    height:40%;
+    width:100%;
+
+}
+
+.bawah{
+    background-color: blue;
+    height:37%;
+    width:100%;
+  
+}

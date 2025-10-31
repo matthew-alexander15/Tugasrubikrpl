@@ -1,0 +1,18 @@
+.flag{
+ width: 400px;
+ height: 250px;
+ border:black 1px solid;
+
+}
+
+.atas1{
+  background-color: red;
+  height: 50%;
+  width: 100%;
+}
+
+.bawah1{
+  background-color: white;
+  height: 50%;
+  width:100%;
+}
